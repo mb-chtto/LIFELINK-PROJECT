@@ -89,19 +89,19 @@ export const HomePage: React.FC<HomePageProps> = ({ language, onNavigate }) => {
 
   const cardImages: Record<'awareness' | 'organs' | 'process' | 'myths', { src: string; alt: string }> = {
     awareness: {
-      src: '/src/assets/images/home_donation_bridge_1796323735693.jpg',
+      src: `${import.meta.env.BASE_URL}src/assets/images/home_donation_bridge_1796323735693.jpg`,
       alt: 'Supportive hands framing a glowing teal heart and lifeline pulse',
     },
     organs: {
-      src: '/src/assets/images/medical_ethics_team_1796322607327.jpg',
+      src: `${import.meta.env.BASE_URL}src/assets/images/medical_ethics_team_1796322607327.jpg`,
       alt: 'Physicians consulting collaboratively on medical eligibility and transplant care',
     },
     process: {
-      src: '/src/assets/images/home_tissue_mosaic_1796323737684.jpg',
+      src: `${import.meta.env.BASE_URL}src/assets/images/home_tissue_mosaic_1796323737684.jpg`,
       alt: 'Anatomical illustration of heart, lungs, liver, kidneys, and eye cornea',
     },
     myths: {
-      src: '/src/assets/images/myth_emergency_care_1796323384676.jpg',
+      src: `${import.meta.env.BASE_URL}src/assets/images/myth_emergency_care_1796323384676.jpg`,
       alt: 'Emergency doctors prioritising patient care in hospital bay',
     },
   };
@@ -152,7 +152,7 @@ export const HomePage: React.FC<HomePageProps> = ({ language, onNavigate }) => {
             <div className="lg:col-span-5 flex items-stretch">
               <div className="w-full rounded-2xl overflow-hidden bg-white border border-slate-200/90 shadow-sm flex items-center justify-center">
                 <ResilientImage
-                  src="/src/assets/images/hero_organ_silhouette_1796322606676.jpg"
+                  src={`${import.meta.env.BASE_URL}src/assets/images/hero_organ_silhouette_1796322606676.jpg`}
                   alt="Medical illustration of human silhouette showing heart, lungs, liver, kidneys, and interconnected life-lines"
                   fallbackTitle="LIFE LINK Human Organ Awareness Illustration"
                   className="w-full h-full object-cover min-h-[280px] lg:min-h-[380px]"
@@ -223,7 +223,7 @@ export const HomePage: React.FC<HomePageProps> = ({ language, onNavigate }) => {
           <div className="lg:col-span-6 flex items-stretch">
             <div className="w-full rounded-2xl overflow-hidden border border-slate-200 bg-[#F2F7FC]">
               <ResilientImage
-                src="/src/assets/images/home_living_hope_1796323736784.jpg"
+                src={`${import.meta.env.BASE_URL}src/assets/images/home_living_hope_1796323736784.jpg`}
                 alt="Warm illustration of a smiling young woman and her family outdoors symbolizing renewed health and hope"
                 fallbackTitle="Hope & Restored Life"
                 className="w-full h-full object-cover min-h-[280px]"
@@ -298,7 +298,7 @@ export const HomePage: React.FC<HomePageProps> = ({ language, onNavigate }) => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
             <div className="lg:col-span-6 rounded-2xl overflow-hidden border border-slate-200 bg-[#F2F7FC]">
               <ResilientImage
-                src="/src/assets/images/home_tissue_mosaic_1796323737684.jpg"
+                src={`${import.meta.env.BASE_URL}src/assets/images/home_tissue_mosaic_1796323737684.jpg`}
                 alt="Anatomical illustration connecting heart, lungs, liver, kidneys, and eye cornea"
                 fallbackTitle="Interactive Organ & Tissue Explorer"
                 className="w-full h-full object-cover min-h-[240px]"
@@ -406,7 +406,7 @@ export const HomePage: React.FC<HomePageProps> = ({ language, onNavigate }) => {
           <div className="lg:col-span-7 rounded-2xl bg-[#F2F7FC] border border-slate-200 overflow-hidden grid grid-cols-1 sm:grid-cols-12">
             <div className="sm:col-span-5 bg-white">
               <ResilientImage
-                src="/src/assets/images/awareness_family_talk_1796322608203.jpg"
+                src={`${import.meta.env.BASE_URL}src/assets/images/awareness_family_talk_1796322608203.jpg`}
                 alt="Multi-generational family discussing organ donation wishes together"
                 fallbackTitle="Family Conversation"
                 className="w-full h-full object-cover min-h-[220px]"
@@ -478,7 +478,7 @@ export const HomePage: React.FC<HomePageProps> = ({ language, onNavigate }) => {
       <section className="relative overflow-hidden bg-[#123B68] text-white">
         <div className="absolute inset-0 opacity-25 pointer-events-none">
           <ResilientImage
-            src="/src/assets/images/legacy_hope_banner_1796322607406.jpg"
+            src={`${import.meta.env.BASE_URL}src/assets/images/legacy_hope_banner_1796322607406.jpg`}
             alt=""
             className="w-full h-full object-cover"
           />
