@@ -84,7 +84,7 @@ export const AwarenessPage: React.FC<AwarenessPageProps> = ({ language, onNaviga
           <div className="lg:col-span-5 flex items-stretch">
             <div className="w-full rounded-2xl overflow-hidden border border-slate-200 bg-[#F2F7FC]">
               <ResilientImage
-                src="/src/assets/images/medical_ethics_team_1796322607327.jpg"
+                src={`${import.meta.env.BASE_URL}src/assets/images/medical_ethics_team_1796322607327.jpg`}
                 alt="Doctors consulting collaboratively on organ donation care and ethical evaluation"
                 fallbackTitle="Medical Ethics & Transplant Care"
                 className="w-full h-full object-cover min-h-[280px]"
@@ -137,7 +137,7 @@ export const AwarenessPage: React.FC<AwarenessPageProps> = ({ language, onNaviga
           <div className="lg:col-span-5 flex items-stretch order-2 lg:order-1">
             <div className="w-full rounded-2xl overflow-hidden border border-slate-200 bg-[#F2F7FC]">
               <ResilientImage
-                src="/src/assets/images/awareness_family_talk_1796322608203.jpg"
+                src={`${import.meta.env.BASE_URL}src/assets/images/awareness_family_talk_1796322608203.jpg`}
                 alt="Multi-generational Indian family having a calm, supportive conversation at home"
                 fallbackTitle="Family Discussion & Support"
                 className="w-full h-full object-cover min-h-[280px]"
